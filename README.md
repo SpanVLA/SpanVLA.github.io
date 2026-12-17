@@ -24,7 +24,7 @@ The linked arXiv record currently contains the earlier version. Data and benchma
 
 ```bibtex
 @article{zhou2026spanvla,
-  author  = {Zhou, Zewei and Yang, Ruining and Qi, Xuewei and Guo, Yiluan and Chen, Sherry X. and Feng, Tao and Pistunova, Kateryna and Shen, Yishan and Su, Lili and Ma, Jiaqi},
+  author  = {Zhou, Zewei and Yang, Ruining and Qi, Xuewei and Guo, Yiluan and Chen, Sherry X. and Feng, Tao and Pistunova, Kateryna and Shen, Yishan and Zimmer, Walter and Su, Lili and Ma, Jiaqi},
   title   = {SpanVLA: Learning from Negative-Recovery Samples with Fast Action Bridging for Vision-Language-Action Model},
   journal = {arXiv preprint arXiv:2604.19710},
   year    = {2026}
