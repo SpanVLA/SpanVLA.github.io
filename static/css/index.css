@@ -11,3 +11,5 @@ body{line-height:1.65}.container{max-width:1080px}.section{padding-top:54px;padd
 .nav-brand{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;line-height:1}.nav-brand img{display:block;width:28px;height:28px;object-fit:contain}.nav-brand span{transform:translateY(1px)}.brand{align-items:center;gap:12px}.brand img{display:block;width:62px;height:62px;object-fit:contain}.brand span{display:block;line-height:1;transform:translateY(3px)}@media(max-width:700px){.brand img{width:52px;height:52px}.nav-brand img{width:24px;height:24px}}
 
 .score-gain{color:darkgreen;font-size:.9em;font-weight:600;margin-left:4px}
+
+.publication-venue{margin:-5px 0 24px;font-size:22px;font-style:italic;font-weight:600;line-height:1.4;color:var(--ink)}@media(max-width:700px){.publication-venue{font-size:20px;margin-bottom:22px}}
